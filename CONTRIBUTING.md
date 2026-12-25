@@ -21,5 +21,5 @@ uv run dbt build --profiles-dir ci
 
 1. [IMF の一覧](https://dsbb.imf.org/)から、その国の NSDP のページを開き、SDMX のファイルがあるかを見る
 2. 公表機関の利用条件を読み、再配布できることを確かめる
-3. `sources.json` に、国・公表機関・利用条件・ファイルの URL を足す。更新のたびにファイルの URL が変わる国は、`ページの URL#分野コード`（例: `…/egdds/#CPI`）と書くと、ページのリンクから探す
+3. `sources.json` に、国・公表機関・利用条件・ファイルの URL を足す。更新のたびにファイルの URL が変わる国は、`ページの URL#分野コード`（例: `…/egdds/#CPI`）と書くと、ページのリンクから探す。足した国のコードを `tabledoc.yml` の `spatial_coverage` にも書く
 4. 人口・GDP・就業者数・輸出入額を世界銀行などの値と比べ、単位の倍率の誤りがあれば `models/statistics/stg/stg_series.sql` で直す
