@@ -1,0 +1,28 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 国と公表機関の一覧
+description: |-
+  収録している国と、統計を公表している機関、利用条件です。1 行が 1 か国の 1 機関です。オーストリアは、統計局と中央銀行の 2 行があります。
+primary_key: [country_code, publisher]
+sources: [nsdp]
+columns:
+  - name: country_code
+    title: 国コード
+    description: ISO 3166-1 alpha-3 の 3 文字コード
+    dimension: categorical
+  - name: iso2_code
+    title: 2 文字の国コード
+    description: ISO 3166-1 alpha-2
+    dimension: categorical
+  - name: country
+    title: 国名
+    dimension: categorical
+  - name: publisher
+    title: 公表機関
+    description: 出典として示す機関の名前
+  - name: license
+    title: 利用条件
+  - name: license_url
+    title: 利用条件のページ
+  - name: page_url
+    title: NSDP のページ
+    description: その国の主要な統計とファイルが並ぶページ

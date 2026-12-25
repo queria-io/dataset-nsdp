@@ -1,0 +1,283 @@
+[
+  {
+    "country_code": "GEO",
+    "iso2_code": "GE",
+    "country": "ジョージア",
+    "publisher": "National Statistics Office of Georgia (Geostat)",
+    "license": "出典を示せば商用も含め自由に利用できる",
+    "license_url": "https://geostat.ge/en/page/monacemta-gamoyenebis-pirobebi",
+    "page_url": "https://nbg.gov.ge/en/page/nsdp",
+    "files": [
+      "https://nbg.gov.ge/fm/nsdp/geostat/cpi-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/emp-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/ind-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/met-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/nag-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/pop-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/ppi-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/uem-geo.xml",
+      "https://nbg.gov.ge/fm/nsdp/geostat/woe-geo.xml"
+    ]
+  },
+  {
+    "country_code": "MNG",
+    "iso2_code": "MN",
+    "country": "モンゴル",
+    "publisher": "National Statistics Office of Mongolia",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.nso.mn/en/terms_of_use",
+    "page_url": "https://nsdp.nso.mn/",
+    "files": [
+      "https://nsdp.nso.mn/files/CPI_Mongolia.xml",
+      "https://nsdp.nso.mn/files/IND_Mongolia.xml",
+      "https://nsdp.nso.mn/files/MET_Mongolia.xml",
+      "https://nsdp.nso.mn/files/NAG_Mongolia.xml",
+      "https://nsdp.nso.mn/files/POP_Mongolia.xml",
+      "https://nsdp.nso.mn/files/PPI_Mongolia.xml"
+    ]
+  },
+  {
+    "country_code": "AUT",
+    "iso2_code": "AT",
+    "country": "オーストリア",
+    "publisher": "Statistics Austria",
+    "license": "出典を示せば商用も含め自由に利用できる",
+    "license_url": "https://www.statistik.at/en/about-us/responsibilities-and-principles/legal-basis/website-information",
+    "page_url": "https://www.oenb.at/en/daten-und-forschung/individuelle-datenabfrage/sdds-plus/national-summary-data-page.html",
+    "files": [
+      "http://www.statistik.at/sdds/sdmx/CPI.xml",
+      "http://www.statistik.at/sdds/sdmx/IND.xml",
+      "http://www.statistik.at/sdds/sdmx/MET.xml",
+      "http://www.statistik.at/sdds/sdmx/POP.xml",
+      "http://www.statistik.at/sdds/sdmx/PPI.xml",
+      "http://www.statistik.at/sdds/sdmx/WOE.xml"
+    ]
+  },
+  {
+    "country_code": "AUT",
+    "iso2_code": "AT",
+    "country": "オーストリア",
+    "publisher": "Oesterreichische Nationalbank",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.oenb.at/en/Services/copyright-notice-and-disclaimer.html",
+    "page_url": "https://www.oenb.at/en/daten-und-forschung/individuelle-datenabfrage/sdds-plus/national-summary-data-page.html",
+    "files": [
+      "https://www.oenb.at/docroot/SDDSplus/SDDS_EMP.xml",
+      "https://www.oenb.at/docroot/SDDSplus/SDDS_UEM.xml"
+    ]
+  },
+  {
+    "country_code": "CZE",
+    "iso2_code": "CZ",
+    "country": "チェコ",
+    "publisher": "Czech Statistical Office",
+    "license": "CC BY 4.0",
+    "license_url": "https://csu.gov.cz/conditions_for_use_and_further_dissemination",
+    "page_url": "https://www.cnb.cz/en/statistics/sdds_plus/",
+    "files": [
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=CPI",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=EMP",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=IND",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=MET",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=NAG",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=POP",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=PPI",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=UEM",
+      "https://vdb.czso.cz/pll/eweb/sdmx.getXML?d=WOE"
+    ]
+  },
+  {
+    "country_code": "FIN",
+    "iso2_code": "FI",
+    "country": "フィンランド",
+    "publisher": "Statistics Finland",
+    "license": "CC BY 4.0",
+    "license_url": "https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use",
+    "page_url": "https://www.suomenpankki.fi/en/Statistics/economic-and-financial-data/",
+    "files": [
+      "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_CPI.xml",
+      "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_IND.xml",
+      "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_PPI.xml",
+      "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_UEM.xml",
+      "https://bofsddsplus.blob.core.windows.net/files/IMF_ECOFINDSD_POP.xml",
+      "https://bofsddsplus.blob.core.windows.net/files/IMF_ECOFINDSD_WOE.xml"
+    ]
+  },
+  {
+    "country_code": "FRA",
+    "iso2_code": "FR",
+    "country": "フランス",
+    "publisher": "Insee",
+    "license": "Licence Ouverte 2.0",
+    "license_url": "https://insee.fr/en/information/2409130",
+    "page_url": "https://www.insee.fr/en/statistiques/2136564",
+    "files": [
+      "https://bdm.insee.fr/series/sdmx/data/CPI",
+      "https://bdm.insee.fr/series/sdmx/data/EMP",
+      "https://bdm.insee.fr/series/sdmx/data/IND",
+      "https://bdm.insee.fr/series/sdmx/data/MET",
+      "https://bdm.insee.fr/series/sdmx/data/POP",
+      "https://bdm.insee.fr/series/sdmx/data/PPI",
+      "https://bdm.insee.fr/series/sdmx/data/UEM",
+      "https://bdm.insee.fr/series/sdmx/data/WOE"
+    ]
+  },
+  {
+    "country_code": "DEU",
+    "iso2_code": "DE",
+    "country": "ドイツ",
+    "publisher": "Statistisches Bundesamt (Destatis)",
+    "license": "出典を示せば複製・配布できる",
+    "license_url": "https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html",
+    "page_url": "https://www.destatis.de/EN/Themes/Economy/Short-Term-Indicators/IMF/NSDP.html",
+    "files": [
+      "https://www.destatis.de/static/EN/sddsplus/CPI.xml",
+      "https://www.destatis.de/static/EN/sddsplus/EMP.xml",
+      "https://www.destatis.de/static/EN/sddsplus/IND.xml",
+      "https://www.destatis.de/static/EN/sddsplus/MET.xml",
+      "https://www.destatis.de/static/EN/sddsplus/NAG.xml",
+      "https://www.destatis.de/static/EN/sddsplus/POP.xml",
+      "https://www.destatis.de/static/EN/sddsplus/PPI.xml",
+      "https://www.destatis.de/static/EN/sddsplus/UEM_LU_PE_NUM.xml",
+      "https://www.destatis.de/static/EN/sddsplus/WOE.xml"
+    ]
+  },
+  {
+    "country_code": "HUN",
+    "iso2_code": "HU",
+    "country": "ハンガリー",
+    "publisher": "Hungarian Central Statistical Office",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.ksh.hu/copyright_eng",
+    "page_url": "https://www.ksh.hu/docs/eng/imf/sdds_plus.html",
+    "files": [
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Consumer_Price_Index.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Earnings.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Employment.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Merchandise_Trade.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Population.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Producer_Price_Index.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Production_Index.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Production_Index_NACERev2.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/Unemployment.xml"
+    ]
+  },
+  {
+    "country_code": "ISR",
+    "iso2_code": "IL",
+    "country": "イスラエル",
+    "publisher": "Israel Central Bureau of Statistics",
+    "license": "出典を示せば商用も含め利用できる",
+    "license_url": "https://www.cbs.gov.il/en/Pages/Enduser-license.aspx",
+    "page_url": "https://boardsgenerator.cbs.gov.il/pages/WebParts/SddsPagePlus.aspx",
+    "files": [
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_CPI/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_EMP/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_IND/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_MET/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_POP/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_PPI/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_UEM/1",
+      "https://apis.cbs.gov.il/SDMX/DATA/IMF/ECOFIN_WOE/1"
+    ]
+  },
+  {
+    "country_code": "JPN",
+    "iso2_code": "JP",
+    "country": "日本",
+    "publisher": "政府統計の総合窓口（e-Stat）",
+    "license": "政府統計の総合窓口（e-Stat）利用規約（CC BY 4.0 と互換）",
+    "license_url": "https://www.e-stat.go.jp/terms-of-use",
+    "page_url": "https://www.e-stat.go.jp/en/data/nsdp/",
+    "files": [
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/CPI_00M.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/EMP_00M.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/IND_00M.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/MET_00M.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/NAG_00Q.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/POP_00M.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/UEM_00M.xml",
+      "https://www.e-stat.go.jp/data/nsdp/sdmx/WOE_00M.xml"
+    ]
+  },
+  {
+    "country_code": "LVA",
+    "iso2_code": "LV",
+    "country": "ラトビア",
+    "publisher": "Central Statistical Bureau of Latvia",
+    "license": "CC BY 4.0",
+    "license_url": "https://stat.gov.lv/en/about-osp",
+    "page_url": "https://www.csp.gov.lv/en/national_summary_data_page",
+    "files": [
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/employment_q.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/met.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/na.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/pcid_pcpi_ix.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/population.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/ppi.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/prodindex.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/unemployment_q.xml",
+      "https://admin.stat.gov.lv/sites/default/files/sdds_plus/wages.xml"
+    ]
+  },
+  {
+    "country_code": "LUX",
+    "iso2_code": "LU",
+    "country": "ルクセンブルク",
+    "publisher": "STATEC",
+    "license": "CC0 1.0",
+    "license_url": "https://statistiques.public.lu/en/support/notice.html",
+    "page_url": "https://statistiques.public.lu/fr/donnees/sdds-plus-ecofin.html",
+    "files": [
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/external/MET.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/population/POP.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/CPI.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/EMP.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/IND.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/NAG.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/PPI.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/UEM.xml",
+      "https://statistiques.public.lu/dam-assets/fr/economie-totale-prix/sdds-plus-ecofin/real/WOE.xml"
+    ]
+  },
+  {
+    "country_code": "SWE",
+    "iso2_code": "SE",
+    "country": "スウェーデン",
+    "publisher": "Statistics Sweden",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.scb.se/en/About-us/about-the-website-and-terms-of-use/",
+    "page_url": "https://www.scb.se/en/finding-statistics/thematic-areas/economic-statistics/sdds-plus-economic-and-financial-data/",
+    "files": [
+      "http://share.scb.se/AA0102/data/ECOFIN_CPI_M_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_EMP_M_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_IND_M_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_MET_M_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_NAG_08_Q_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_POP_A_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_PPI_M_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_UEM_M_SE1.xml",
+      "http://share.scb.se/AA0102/data/ECOFIN_WOE_M_SE1.xml"
+    ]
+  },
+  {
+    "country_code": "GBR",
+    "iso2_code": "GB",
+    "country": "英国",
+    "publisher": "Office for National Statistics",
+    "license": "Open Government Licence v3.0",
+    "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "page_url": "http://www.ons.gov.uk/aboutus/IMFpage",
+    "files": [
+      "https://static.ons.gov.uk/imf/CPI_GBR.xml",
+      "https://static.ons.gov.uk/imf/EMP_GBR.xml",
+      "https://static.ons.gov.uk/imf/IND_GBR.xml",
+      "https://static.ons.gov.uk/imf/MET_GBR.xml",
+      "https://static.ons.gov.uk/imf/NAG_GBR.xml",
+      "https://static.ons.gov.uk/imf/POP_GBR.xml",
+      "https://static.ons.gov.uk/imf/PPI_GBR.xml",
+      "https://static.ons.gov.uk/imf/UEM_GBR.xml",
+      "https://static.ons.gov.uk/imf/WOE_GBR.xml"
+    ]
+  }
+]

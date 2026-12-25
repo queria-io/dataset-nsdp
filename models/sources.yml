@@ -1,0 +1,5 @@
+sources:
+  - name: _source
+    database: nsdp
+    tables:
+      - name: observations

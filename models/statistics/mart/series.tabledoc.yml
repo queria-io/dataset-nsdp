@@ -1,0 +1,66 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 系列の一覧
+description: |-
+  国ごとにある指標の一覧です。1 行が 1 か国の 1 指標の 1 周期です。
+
+  指標コードは、各国のファイルに書かれている IMF のコードです。末尾などの部分が、単位や調整の方法を表します。
+
+  - IX は指数、PT は %、XDC は自国通貨、EUR はユーロ、USD は米ドル、PE_NUM は人数
+  - SA は季節調整済み、R は実質
+  - LUR で始まる失業率は、コードが PE_NUM で終わっていても % です
+
+  よく使う指標コード:
+
+  - 名目 GDP: NGDP_XDC、NGDP_SA_XDC、NGDP_SA_EUR
+  - 消費者物価指数: PCPI_IX（14 か国すべてにある）
+  - 生産者物価指数: PPPI_IX
+  - 鉱工業生産指数: AIP_IX、AIP_SA_IX
+  - 就業者数: LE_PE_NUM、LE_PE_SA_NUM
+  - 失業者数: LU_PE_NUM
+  - 人口: LP_PE_NUM
+  - 輸出額・輸入額: TXG_FOB と TMG_CIF に、通貨の XDC・EUR・USD が続く
+primary_key: [country_code, topic_code, indicator_code, frequency]
+sources: [nsdp]
+columns:
+  - name: country_code
+    title: 国コード
+    description: ISO 3166-1 alpha-3 の 3 文字コード
+    dimension: categorical
+  - name: topic_code
+    title: 分野コード
+    description: IMF の分野のコード
+    dimension: categorical
+  - name: topic
+    title: 分野
+    dimension: categorical
+  - name: indicator_code
+    title: 指標コード
+    description: IMF の指標のコード
+    dimension: categorical
+  - name: is_seasonally_adjusted
+    title: 季節調整済みか
+    description: 指標コードに SA があれば true。コードに書かずに季節調整した値を載せている国もありうる
+  - name: frequency
+    title: 周期
+    description: annual は年、quarterly は四半期、monthly は月
+    dimension: categorical
+  - name: unit_multiplier
+    title: 単位の倍率
+    description: 10 の何乗を掛けると、人・通貨・% などの単位になるか。3 なら千、6 なら百万。公表された倍率では桁が合わない系列は直している
+  - name: published_unit_multiplier
+    title: 公表された単位の倍率
+    description: ファイルに書かれている倍率。unit_multiplier と違う行が、Queria が直した系列
+  - name: base_period
+    title: 指数の基準
+    description: ファイルに書かれている基準年。指数でない系列は空
+    dimension: categorical
+  - name: note
+    title: 注意
+    description: 指標コードと値の単位が合わない系列の説明
+  - name: first_period
+    title: 最初の時期
+  - name: last_period
+    title: 最新の時期
+  - name: source_url
+    title: 出典 URL
+    description: その国のファイル
