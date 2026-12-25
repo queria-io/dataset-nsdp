@@ -7,17 +7,18 @@ description: |-
 
   - IX は指数、PT は %、XDC は自国通貨、EUR はユーロ、USD は米ドル、PE_NUM は人数
   - SA は季節調整済み、R は実質
+  - BY_CP_A_IX は前年の同じ時期を 100 とした指数、BY_PP_IX は前の時期を 100 とした指数、FY は会計年度
   - LUR で始まる失業率は、コードが PE_NUM で終わっていても % です
 
   よく使う指標コード:
 
   - 名目 GDP: NGDP_XDC、NGDP_SA_XDC、NGDP_SA_EUR
-  - 消費者物価指数: PCPI_IX（14 か国すべてにある）
+  - 消費者物価指数: PCPI_IX（21 か国すべてにある）
   - 生産者物価指数: PPPI_IX
   - 鉱工業生産指数: AIP_IX、AIP_SA_IX
   - 就業者数: LE_PE_NUM、LE_PE_SA_NUM
   - 失業者数: LU_PE_NUM
-  - 人口: LP_PE_NUM
+  - 人口: LP_PE_NUM（セルビアは LP_PE_NUM_EOP）
   - 輸出額・輸入額: TXG_FOB と TMG_CIF に、通貨の XDC・EUR・USD が続く
 primary_key: [country_code, topic_code, indicator_code, frequency]
 sources: [nsdp]
@@ -57,7 +58,7 @@ columns:
     dimension: categorical
   - name: note
     title: 注意
-    description: 指標コードと値の単位が合わない系列の説明
+    description: 指標コードと値の単位が合わない、途中で値がつながらないなど、読むときに注意が要る系列の説明
   - name: first_period
     title: 最初の時期
   - name: last_period
