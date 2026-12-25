@@ -25,6 +25,7 @@ topics:
   - NSDP
   - SDMX
 language: ja
+spatial_coverage: [AT, BN, CZ, DE, ES, FI, FR, GB, GE, HU, IL, JP, LU, LV, MN, NL, PA, PK, RS, SE, SI, SR]
 
 licenses:
   - id: various
