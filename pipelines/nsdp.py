@@ -92,4 +92,5 @@ def fetch_file(url: str, out: Path) -> None:
 
 def fetch_all(con=None) -> None:
     urls = [url for source in json.loads(SOURCES.read_text(encoding="utf-8")) for url in source["files"]]
-    ingest(TABLE, dict.fromkeys(urls), fetch_file, remove_missing=True, con=con)
+    # テストが全部の国の値を調べるので、PR のビルド確認でも全部のファイルを取得する
+    ingest(TABLE, dict.fromkeys(urls), fetch_file, remove_missing=True, sample=len(urls), con=con)
