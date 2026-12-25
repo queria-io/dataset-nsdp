@@ -95,6 +95,7 @@
     "license_url": "https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use",
     "page_url": "https://www.suomenpankki.fi/en/Statistics/economic-and-financial-data/",
     "files": [
+      "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_NAMAIN_NAG.xml",
       "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_CPI.xml",
       "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_IND.xml",
       "https://bof-p-dmz-sddsplus-api.bof.fi/files/IMF_ECOFINDSD_PPI.xml",
@@ -112,6 +113,7 @@
     "license_url": "https://insee.fr/en/information/2409130",
     "page_url": "https://www.insee.fr/en/statistiques/2136564",
     "files": [
+      "https://bdm.insee.fr/series/sdmx/data/NAG_GNA",
       "https://bdm.insee.fr/series/sdmx/data/CPI",
       "https://bdm.insee.fr/series/sdmx/data/EMP",
       "https://bdm.insee.fr/series/sdmx/data/IND",
@@ -151,6 +153,8 @@
     "license_url": "https://www.ksh.hu/copyright_eng",
     "page_url": "https://www.ksh.hu/docs/eng/imf/sdds_plus.html",
     "files": [
+      "https://www.ksh.hu/docs/eng/imf/sdmx/National_Accounts.xml",
+      "https://www.ksh.hu/docs/eng/imf/sdmx/National_Accounts_average.xml",
       "https://www.ksh.hu/docs/eng/imf/sdmx/Consumer_Price_Index.xml",
       "https://www.ksh.hu/docs/eng/imf/sdmx/Earnings.xml",
       "https://www.ksh.hu/docs/eng/imf/sdmx/Employment.xml",
@@ -289,6 +293,7 @@
     "license_url": "https://www.cbs.nl/en-gb/about-us/website/copyright",
     "page_url": "https://www.dnb.nl/statistieken/achtergrond-informatie/macrodata-voor-imf/",
     "files": [
+      "https://download.cbs.nl/sdds/SDDS_NL_NAG.xml",
       "https://download.cbs.nl/sdds/SDDS_NL_IND.xml",
       "https://download.cbs.nl/sdds/SDDS_NL_EMP.xml",
       "https://download.cbs.nl/sdds/SDDS_NL_UEM.xml",
@@ -328,6 +333,7 @@
     "license_url": "https://ine.es/dyngs/AYU/en/index.htm?cid=125",
     "page_url": "https://www.ine.es/en/fmi/nsdp_en.htm",
     "files": [
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF_MAIN/NAG",
       "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/IND",
       "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/EMP",
       "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/UEM",
@@ -407,6 +413,21 @@
       "https://www.inec.gob.pa/pdnr/precioycosto/IPP.xml",
       "https://www.inec.gob.pa/pdnr/sociondemograficos/poblacion.xml",
       "https://www.inec.gob.pa/pdnr/indicadoreseconomicos/comercio.xml"
+    ]
+  },
+  {
+    "country_code": "SUR",
+    "iso2_code": "SR",
+    "country": "スリナム",
+    "publisher": "General Bureau of Statistics (ABS)",
+    "license": "CC BY 4.0",
+    "license_url": "https://statistics-suriname.org/",
+    "page_url": "https://statistics-suriname.org/enhanced-general-data-dissemination-standard-egdds/",
+    "files": [
+      "https://statistics-suriname.org/enhanced-general-data-dissemination-standard-egdds/#NAG",
+      "https://statistics-suriname.org/enhanced-general-data-dissemination-standard-egdds/#CPI",
+      "https://statistics-suriname.org/enhanced-general-data-dissemination-standard-egdds/#MET",
+      "https://statistics-suriname.org/enhanced-general-data-dissemination-standard-egdds/#POP"
     ]
   }
 ]
