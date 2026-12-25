@@ -1,0 +1,41 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 値
+description: |-
+  国と指標ごとの値です。1 行が 1 か国の 1 指標の 1 時期です。
+
+  - 国を並べるときは、indicator_code と frequency を 1 つに絞ってください
+  - 同じ指標でも、国によって季節調整の有無や通貨が違い、コードが分かれます。series で、その国にあるコードを確かめてください
+  - 物価や生産の指数は、基準年が国によって違います。水準ではなく、前年比などの伸び率で比べてください
+  - 賃金は、国によって月額・週額・時間額・指数の違いがあります。金額をそのまま比べないでください
+  - 値は後から改定されます。この表は、最新のファイルにある値だけを持ちます
+primary_key: [country_code, topic_code, indicator_code, frequency, period_start]
+sources: [nsdp]
+columns:
+  - name: country_code
+    title: 国コード
+    description: ISO 3166-1 alpha-3 の 3 文字コード
+    dimension: categorical
+  - name: topic_code
+    title: 分野コード
+    description: series の topic_code と同じ
+    dimension: categorical
+  - name: indicator_code
+    title: 指標コード
+    description: series の indicator_code と同じ
+    dimension: categorical
+  - name: frequency
+    title: 周期
+    description: annual は年、quarterly は四半期、monthly は月
+    dimension: categorical
+  - name: period_start
+    title: 時期の初日
+    description: 2026 年第 3 四半期なら 2026-07-01
+  - name: value
+    title: 値
+    description: 倍率を掛けて、人・通貨・% などの単位にそろえた値。published_value に 10 の unit_multiplier 乗を掛けている
+  - name: published_value
+    title: 公表された値
+    description: ファイルに書かれている値のまま。千人・百万ユーロなどの単位で書かれている
+  - name: source_url
+    title: 出典 URL
+    description: 値を取った、その国のファイル

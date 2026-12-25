@@ -1,0 +1,9 @@
+# PR のビルド確認用。公開ストレージには書かず、手元の DuckDB ファイルに作る
+nsdp:
+  target: default
+  outputs:
+    default:
+      type: duckdb
+      path: target/nsdp.duckdb
+      schema: main
+      threads: 1

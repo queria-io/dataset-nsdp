@@ -1,0 +1,64 @@
+# 各国の統計局が公表する主要な経済統計
+
+日本・ドイツ・フランス・英国・スウェーデン・モンゴルなど 14 か国の、GDP、消費者物価、生産者物価、鉱工業生産、就業者、失業、賃金、人口、輸出入の統計です。どの国も同じ項目名で、1 つの表に入っています。
+
+各国は、IMF のデータ公表基準に沿って、主要な統計を National Summary Data Page（NSDP）というページにまとめ、共通の形式（SDMX）のファイルを付けています。このデータセットは、そのファイルを各国のサイトから直接取得しています。
+
+| テーブル | 内容 |
+| --- | --- |
+| `statistics.observations` | 国×指標×時期の値 |
+| `statistics.series` | 国ごとにある指標の一覧（周期、単位の倍率、基準年、期間） |
+| `statistics.countries` | 国と公表機関の一覧（利用条件、ページ） |
+
+## 使い方
+
+消費者物価の前年同月比（%）を国ごとに並べる:
+
+```sql
+SELECT country_code, period_start,
+  100 * (value / lag(value, 12) OVER (PARTITION BY country_code ORDER BY period_start) - 1) AS change
+FROM nsdp.statistics.observations
+WHERE indicator_code = 'PCPI_IX' AND frequency = 'monthly'
+ORDER BY period_start DESC, country_code;
+```
+
+ある国にある指標を探す:
+
+```sql
+SELECT topic, indicator_code, frequency, first_period, last_period
+FROM nsdp.statistics.series
+WHERE country_code = 'JPN';
+```
+
+## 読むときの注意
+
+- 指数の基準年は国によって違います。伸び率で比べてください
+- 賃金は、国によって月額・週額・時間額・指数の違いがあります
+- 国によって、ある指標とない指標があります。フィンランド・フランス・ハンガリー・イスラエル・オーストリアの GDP などは、このデータセットにはありません
+- `value` は、公表された値に単位の倍率を掛けたものです。公表された値は `published_value` にあります
+- 倍率のとおりに掛けると桁が合わない系列は、倍率を直しています。チェコの就業者数・輸出入額・平均賃金、ルクセンブルクの就業者数、ラトビアの失業率です。元の倍率は `series` の `published_unit_multiplier` にあります
+- 指標コードと値の単位が合わない系列は、`series` の `note` に書いています
+
+## 出典と利用条件
+
+利用条件は国ごとに違います。どの国も出典を示せば利用できます（ルクセンブルクは出典の表示も任意）。使う国の公表機関を出典として示してください。Queria は、時期の書き方と単位をそろえ、値の無い時期を除いています。
+
+| 国 | 公表機関 | 利用条件 |
+| --- | --- | --- |
+| [ジョージア](https://nbg.gov.ge/en/page/nsdp) | National Statistics Office of Georgia (Geostat) | [出典を示せば商用も含め自由に利用できる](https://geostat.ge/en/page/monacemta-gamoyenebis-pirobebi) |
+| [モンゴル](https://nsdp.nso.mn/) | National Statistics Office of Mongolia | [CC BY 4.0](https://www.nso.mn/en/terms_of_use) |
+| [オーストリア](https://www.oenb.at/en/daten-und-forschung/individuelle-datenabfrage/sdds-plus/national-summary-data-page.html) | Statistics Austria | [出典を示せば商用も含め自由に利用できる](https://www.statistik.at/en/about-us/responsibilities-and-principles/legal-basis/website-information) |
+| [オーストリア](https://www.oenb.at/en/daten-und-forschung/individuelle-datenabfrage/sdds-plus/national-summary-data-page.html) | Oesterreichische Nationalbank | [CC BY 4.0](https://www.oenb.at/en/Services/copyright-notice-and-disclaimer.html) |
+| [チェコ](https://www.cnb.cz/en/statistics/sdds_plus/) | Czech Statistical Office | [CC BY 4.0](https://csu.gov.cz/conditions_for_use_and_further_dissemination) |
+| [フィンランド](https://www.suomenpankki.fi/en/Statistics/economic-and-financial-data/) | Statistics Finland | [CC BY 4.0](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) |
+| [フランス](https://www.insee.fr/en/statistiques/2136564) | Insee | [Licence Ouverte 2.0](https://insee.fr/en/information/2409130) |
+| [ドイツ](https://www.destatis.de/EN/Themes/Economy/Short-Term-Indicators/IMF/NSDP.html) | Statistisches Bundesamt (Destatis) | [出典を示せば複製・配布できる](https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html) |
+| [ハンガリー](https://www.ksh.hu/docs/eng/imf/sdds_plus.html) | Hungarian Central Statistical Office | [CC BY 4.0](https://www.ksh.hu/copyright_eng) |
+| [イスラエル](https://boardsgenerator.cbs.gov.il/pages/WebParts/SddsPagePlus.aspx) | Israel Central Bureau of Statistics | [出典を示せば商用も含め利用できる](https://www.cbs.gov.il/en/Pages/Enduser-license.aspx) |
+| [日本](https://www.e-stat.go.jp/en/data/nsdp/) | 政府統計の総合窓口（e-Stat） | [政府統計の総合窓口（e-Stat）利用規約（CC BY 4.0 と互換）](https://www.e-stat.go.jp/terms-of-use) |
+| [ラトビア](https://www.csp.gov.lv/en/national_summary_data_page) | Central Statistical Bureau of Latvia | [CC BY 4.0](https://stat.gov.lv/en/about-osp) |
+| [ルクセンブルク](https://statistiques.public.lu/fr/donnees/sdds-plus-ecofin.html) | STATEC | [CC0 1.0](https://statistiques.public.lu/en/support/notice.html) |
+| [スウェーデン](https://www.scb.se/en/finding-statistics/thematic-areas/economic-statistics/sdds-plus-economic-and-financial-data/) | Statistics Sweden | [CC BY 4.0](https://www.scb.se/en/About-us/about-the-website-and-terms-of-use/) |
+| [英国](http://www.ons.gov.uk/aboutus/IMFpage) | Office for National Statistics | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+
+日本の企業物価指数は日本銀行の統計なので、含めていません。
