@@ -4,7 +4,9 @@
    - ルクセンブルクの就業者数は千人
    - ラトビアの失業率は %
    - セルビアの人口は 1 人
-   - パナマの輸出入は 1 バルボアと 1 キログラム。自由貿易地域の重さは千トン #}
+   - パナマの輸出入は 1 バルボアと 1 キログラム。自由貿易地域の重さは千トン
+   - スリナムの人口・輸出入・1 人あたりの GDP・伸び率・デフレーターは、公表された値のまま
+   - フィンランドの実質 GDP は百万ユーロ #}
 
 select distinct
     o.country_code,
@@ -18,6 +20,9 @@ select distinct
         when o.country_code = 'PAN' and o.indicator in ('PAN_MET_MCT_XDC', 'TMGFZ_CIF_XDC', 'TRXFZ_FOB_XDC') then 3
         when o.country_code = 'PAN' and o.indicator in ('PAN_MET_MCT_KG', 'TMGFZ_R_KG', 'TRXFZ_R_KG') then 6
         when o.country_code = 'PAN' and o.data_domain = 'MET' then 0
+        when o.country_code = 'FIN' and o.indicator = 'NGDP_R_CH_XDC' then 6
+        when o.country_code = 'SUR'
+            and (o.data_domain in ('POP', 'MET') or o.indicator in ('NGDP_D', 'NGDPPC_XDC') or o.indicator like '%GRATE') then 0
         when o.country_code = 'SRB' and o.data_domain = 'POP' then 0
         when o.country_code = 'LVA' and o.indicator = 'LU_RATE' then 0
         else cast(o.unit_mult as integer)
