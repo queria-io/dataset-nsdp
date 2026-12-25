@@ -1,6 +1,6 @@
 # 各国の統計局が公表する主要な経済統計
 
-日本・ドイツ・フランス・英国・スウェーデン・モンゴルなど 14 か国の、GDP、消費者物価、生産者物価、鉱工業生産、就業者、失業、賃金、人口、輸出入の統計です。どの国も同じ項目名で、1 つの表に入っています。
+日本・ドイツ・フランス・英国・スペイン・パキスタンなど 21 か国の、GDP、消費者物価、生産者物価、鉱工業生産、就業者、失業、賃金、人口、輸出入の統計です。どの国も同じ項目名で、1 つの表に入っています。
 
 各国は、IMF のデータ公表基準に沿って、主要な統計を National Summary Data Page（NSDP）というページにまとめ、共通の形式（SDMX）のファイルを付けています。このデータセットは、そのファイルを各国のサイトから直接取得しています。
 
@@ -34,14 +34,17 @@ WHERE country_code = 'JPN';
 
 - 指数の基準年は国によって違います。伸び率で比べてください
 - 賃金は、国によって月額・週額・時間額・指数の違いがあります
-- 国によって、ある指標とない指標があります。フィンランド・フランス・ハンガリー・イスラエル・オーストリアの GDP などは、このデータセットにはありません
+- 国によって、ある指標とない指標があります。フィンランド・フランス・ハンガリー・イスラエル・オーストリア・オランダ・スペインの GDP などは、このデータセットにはありません
 - `value` は、公表された値に単位の倍率を掛けたものです。公表された値は `published_value` にあります
-- 倍率のとおりに掛けると桁が合わない系列は、倍率を直しています。チェコの就業者数・輸出入額・平均賃金、ルクセンブルクの就業者数、ラトビアの失業率です。元の倍率は `series` の `published_unit_multiplier` にあります
-- 指標コードと値の単位が合わない系列は、`series` の `note` に書いています
+- 倍率のとおりに掛けると桁が合わない系列は、倍率を直しています。チェコの就業者数・輸出入額・平均賃金、ルクセンブルクの就業者数、ラトビアの失業率、セルビアの人口、パナマの輸出入額です。元の倍率は `series` の `published_unit_multiplier` にあります
+- 指標コードと値の単位が合わない系列など、読むときに注意が要る系列は、`series` の `note` に書いています
+- ジョージアの人口は、2025 年と 2026 年の間でつながりません。2025 年までの値は、2024 年の人口調査に合わせて改定する前のもので、世界銀行の値より数 % 少なくなります
+- パナマの輸出入額は、世界銀行の値より小さくなります（2024 年の輸出は約 7%、輸入は約 52%）。範囲の違いがあるとみられるので、ほかの国と水準を比べないでください
+- パキスタンの GDP と労働力は、会計年度（7 月から翌年 6 月）の値です。2024 年度は `period_start` が 2023-07-01 です
 
 ## 出典と利用条件
 
-利用条件は国ごとに違います。どの国も出典を示せば利用できます（ルクセンブルクは出典の表示も任意）。使う国の公表機関を出典として示してください。Queria は、時期の書き方と単位をそろえ、値の無い時期を除いています。
+利用条件は国ごとに違います。どの国も出典を示せば利用できます（ルクセンブルクは出典の表示も任意）。使う国の公表機関を出典として示してください。ブルネイは、加工した値であることも示してください。Queria は、時期の書き方と単位をそろえ、値の無い時期を除いています。
 
 | 国 | 公表機関 | 利用条件 |
 | --- | --- | --- |
@@ -60,5 +63,12 @@ WHERE country_code = 'JPN';
 | [ルクセンブルク](https://statistiques.public.lu/fr/donnees/sdds-plus-ecofin.html) | STATEC | [CC0 1.0](https://statistiques.public.lu/en/support/notice.html) |
 | [スウェーデン](https://www.scb.se/en/finding-statistics/thematic-areas/economic-statistics/sdds-plus-economic-and-financial-data/) | Statistics Sweden | [CC BY 4.0](https://www.scb.se/en/About-us/about-the-website-and-terms-of-use/) |
 | [英国](http://www.ons.gov.uk/aboutus/IMFpage) | Office for National Statistics | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| [オランダ](https://www.dnb.nl/statistieken/achtergrond-informatie/macrodata-voor-imf/) | Statistics Netherlands (CBS) | [CC BY 4.0](https://www.cbs.nl/en-gb/about-us/website/copyright) |
+| [スロベニア](https://www.bsi.si/en/statistics/sddsplus) | Statistical Office of the Republic of Slovenia (SURS) | [出典を示せば商用も含め自由に利用できる](https://www.stat.si/StatWeb/en/StaticPages/Index/Copyright) |
+| [スペイン](https://www.ine.es/en/fmi/nsdp_en.htm) | Instituto Nacional de Estadística (INE) | [CC BY 4.0](https://ine.es/dyngs/AYU/en/index.htm?cid=125) |
+| [セルビア](https://www.stat.gov.rs/en-US/nsdp-serbia) | Statistical Office of the Republic of Serbia | [出典を示せば商用も含め利用できる](https://www.stat.gov.rs/en-us/copyright/) |
+| [ブルネイ](https://www.deps.gov.bn/nsdp/) | Department of Economic Planning and Statistics | [出典と加工した旨を示せば自由に利用できる](https://deps.mofe.gov.bn/terms-of-use/) |
+| [パキスタン](https://www.pbs.gov.pk/nsdp/) | Pakistan Bureau of Statistics | [出典を示せば商用も含め利用できる](https://www.pbs.gov.pk/data-dissemination/) |
+| [パナマ](https://www.inec.gob.pa/pdnr/PanamaNSDP.htm) | Instituto Nacional de Estadística y Censo (INEC) | [CC BY 4.0](https://www.inec.gob.pa/) |
 
 日本の企業物価指数は日本銀行の統計なので、含めていません。

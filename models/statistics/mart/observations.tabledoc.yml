@@ -7,6 +7,7 @@ description: |-
   - 同じ指標でも、国によって季節調整の有無や通貨が違い、コードが分かれます。series で、その国にあるコードを確かめてください
   - 物価や生産の指数は、基準年が国によって違います。水準ではなく、前年比などの伸び率で比べてください
   - 賃金は、国によって月額・週額・時間額・指数の違いがあります。金額をそのまま比べないでください
+  - ジョージアの人口は、2025 年までが 2024 年の人口調査に合わせて改定する前の値、2026 年が改定後の値です。2025 年から 2026 年の増加は、実際の増加ではありません
   - 値は後から改定されます。この表は、最新のファイルにある値だけを持ちます
 primary_key: [country_code, topic_code, indicator_code, frequency, period_start]
 sources: [nsdp]
@@ -30,7 +31,7 @@ columns:
     dimension: categorical
   - name: period_start
     title: 時期の初日
-    description: 2026 年第 3 四半期なら 2026-07-01
+    description: 2026 年第 3 四半期なら 2026-07-01。パキスタンの GDP と労働力は会計年度なので、2026 年度なら 2025-07-01
   - name: value
     title: 値
     description: 倍率を掛けて、人・通貨・% などの単位にそろえた値。published_value に 10 の unit_multiplier 乗を掛けている

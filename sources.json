@@ -279,5 +279,134 @@
       "https://static.ons.gov.uk/imf/UEM_GBR.xml",
       "https://static.ons.gov.uk/imf/WOE_GBR.xml"
     ]
+  },
+  {
+    "country_code": "NLD",
+    "iso2_code": "NL",
+    "country": "オランダ",
+    "publisher": "Statistics Netherlands (CBS)",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.cbs.nl/en-gb/about-us/website/copyright",
+    "page_url": "https://www.dnb.nl/statistieken/achtergrond-informatie/macrodata-voor-imf/",
+    "files": [
+      "https://download.cbs.nl/sdds/SDDS_NL_IND.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_EMP.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_UEM.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_WOE.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_CPI.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_PPI.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_MET.xml",
+      "https://download.cbs.nl/sdds/SDDS_NL_POP.xml"
+    ]
+  },
+  {
+    "country_code": "SVN",
+    "iso2_code": "SI",
+    "country": "スロベニア",
+    "publisher": "Statistical Office of the Republic of Slovenia (SURS)",
+    "license": "出典を示せば商用も含め自由に利用できる",
+    "license_url": "https://www.stat.si/StatWeb/en/StaticPages/Index/Copyright",
+    "page_url": "https://www.bsi.si/en/statistics/sddsplus",
+    "files": [
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/1",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/2",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/3",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/4",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/5",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/6",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/7",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/8",
+      "https://sursapi.stat.si/SdmxBankaSlovenije/Home/DownloadSdmx/9"
+    ]
+  },
+  {
+    "country_code": "ESP",
+    "iso2_code": "ES",
+    "country": "スペイン",
+    "publisher": "Instituto Nacional de Estadística (INE)",
+    "license": "CC BY 4.0",
+    "license_url": "https://ine.es/dyngs/AYU/en/index.htm?cid=125",
+    "page_url": "https://www.ine.es/en/fmi/nsdp_en.htm",
+    "files": [
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/IND",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/EMP",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/UEM",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/WOE",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/CPI",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/PPI",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/MET",
+      "https://servicios.ine.es/wstempus/sdmx/EN/BY_CATEGORIA_GRP/IMF/POP"
+    ]
+  },
+  {
+    "country_code": "SRB",
+    "iso2_code": "RS",
+    "country": "セルビア",
+    "publisher": "Statistical Office of the Republic of Serbia",
+    "license": "出典を示せば商用も含め利用できる",
+    "license_url": "https://www.stat.gov.rs/en-us/copyright/",
+    "page_url": "https://www.stat.gov.rs/en-US/nsdp-serbia",
+    "files": [
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=NAG",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=NAGA",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=CPI",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=PPI",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=IND",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=LMI",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=WOE",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=MET",
+      "https://data.stat.gov.rs/NSDPlista/GetStructureSpecific.aspx?naziv=POP"
+    ]
+  },
+  {
+    "country_code": "BRN",
+    "iso2_code": "BN",
+    "country": "ブルネイ",
+    "publisher": "Department of Economic Planning and Statistics",
+    "license": "出典と加工した旨を示せば自由に利用できる",
+    "license_url": "https://deps.mofe.gov.bn/terms-of-use/",
+    "page_url": "https://www.deps.gov.bn/nsdp/",
+    "files": [
+      "https://deps.mofe.gov.bn/wp-content/XML/NAG_BRN.xml",
+      "https://deps.mofe.gov.bn/wp-content/XML/CPI_BRN.xml",
+      "https://deps.mofe.gov.bn/wp-content/XML/MET_BRN.xml",
+      "https://deps.mofe.gov.bn/wp-content/XML/LMI_BRN.xml",
+      "https://deps.mofe.gov.bn/wp-content/XML/POP_BRN.xml"
+    ]
+  },
+  {
+    "country_code": "PAK",
+    "iso2_code": "PK",
+    "country": "パキスタン",
+    "publisher": "Pakistan Bureau of Statistics",
+    "license": "出典を示せば商用も含め利用できる",
+    "license_url": "https://www.pbs.gov.pk/data-dissemination/",
+    "page_url": "https://www.pbs.gov.pk/nsdp/",
+    "files": [
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/NAG.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/QNAG.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/MET.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IND.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/LMI.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/PPI.xml",
+      "https://www.pbs.gov.pk/wp-content/uploads/2020/07/POP.xml"
+    ]
+  },
+  {
+    "country_code": "PAN",
+    "iso2_code": "PA",
+    "country": "パナマ",
+    "publisher": "Instituto Nacional de Estadística y Censo (INEC)",
+    "license": "CC BY 4.0",
+    "license_url": "https://www.inec.gob.pa/",
+    "page_url": "https://www.inec.gob.pa/pdnr/PanamaNSDP.htm",
+    "files": [
+      "https://www.inec.gob.pa/pdnr/cuentasnacionales/PIB.xml",
+      "https://www.inec.gob.pa/pdnr/precioycosto/IPC.xml",
+      "https://www.inec.gob.pa/pdnr/precioycosto/IPP.xml",
+      "https://www.inec.gob.pa/pdnr/sociondemograficos/poblacion.xml",
+      "https://www.inec.gob.pa/pdnr/indicadoreseconomicos/comercio.xml"
+    ]
   }
 ]

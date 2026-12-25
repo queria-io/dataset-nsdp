@@ -9,6 +9,7 @@ select
         when 'EMP' then '就業者'
         when 'UEM' then '失業'
         when 'WOE' then '賃金'
+        when 'LMI' then '労働市場（就業・失業・賃金）'
         when 'POP' then '人口'
         when 'MET' then '輸出入'
     end as topic,
