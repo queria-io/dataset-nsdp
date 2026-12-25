@@ -19,5 +19,7 @@ models:
     +database: nsdp
     +materialized: table
     statistics:
+      raw:
+        +materialized: ephemeral
       stg:
         +materialized: ephemeral

@@ -1,7 +1,7 @@
 {# 値の無い時期（NaN・. など）は行にしない #}
 
 select
-    s.country_code,
+    o.country_code,
     o.data_domain as topic_code,
     o.indicator as indicator_code,
     {{ frequency('o.freq') }} as frequency,
@@ -13,6 +13,5 @@ select
     end as period_start,
     try_cast(o.obs_value as double) as value,
     o._unit as source_url
-from {{ source('_source', 'observations') }} o
-join {{ ref('stg_sources') }} s on s.source_url = o._unit
+from {{ ref('raw_observations') }} o
 where isfinite(try_cast(o.obs_value as double))
