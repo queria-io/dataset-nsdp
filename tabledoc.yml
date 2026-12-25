@@ -1,10 +1,17 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: nsdp
-title: 各国の統計局が公表する主要な経済統計
-description: |-
-  日本・ドイツ・フランス・英国・スペイン・パキスタンなど 22 か国の、GDP、消費者物価、生産者物価、鉱工業生産、就業者、失業、賃金、人口、輸出入の統計です。どの国も同じ項目名で、1 つの表に入っています。
+title:
+  ja: 各国の統計局が公表する主要な経済統計
+  en: Key economic statistics published by national statistical offices
+description:
+  ja: |-
+    日本・ドイツ・フランス・英国・スペイン・パキスタンなど 22 か国の、GDP、消費者物価、生産者物価、鉱工業生産、就業者、失業、賃金、人口、輸出入の統計です。どの国も同じ項目名で、1 つの表に入っています。
 
-  各国は、IMF のデータ公表基準に沿って、主要な統計を National Summary Data Page（NSDP）というページにまとめ、共通の形式（SDMX）のファイルを付けています。このデータセットは、各国の統計局などのファイルを直接読んで作っています。
+    各国は、IMF のデータ公表基準に沿って、主要な統計を National Summary Data Page（NSDP）というページにまとめ、共通の形式（SDMX）のファイルを付けています。このデータセットは、各国の統計局などのファイルを直接読んで作っています。
+  en: |-
+    Statistics on GDP, consumer prices, producer prices, industrial production, employment, unemployment, wages, population, exports, and imports for 22 countries, including Japan, Germany, France, the United Kingdom, Spain, and Pakistan. All countries use the same field names and are held in one table.
+
+    In line with the IMF data dissemination standards, each country compiles its key statistics on a page called the National Summary Data Page (NSDP) and attaches files in a common format (SDMX). This dataset is built by reading the files of national statistical offices and other agencies directly.
 topics:
   - 国際比較
   - 海外
@@ -35,4 +42,6 @@ sources:
 update_frequency: weekly
 schemas:
   - name: statistics
-    title: 統計
+    title:
+      ja: 統計
+      en: Statistics

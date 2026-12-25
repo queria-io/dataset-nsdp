@@ -1,69 +1,139 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 系列の一覧
-description: |-
-  国ごとにある指標の一覧です。1 行が 1 か国の 1 指標の 1 周期です。
+title:
+  ja: 系列の一覧
+  en: List of series
+description:
+  ja: |-
+    国ごとにある指標の一覧です。1 行が 1 か国の 1 指標の 1 周期です。
 
-  指標コードは、各国のファイルに書かれている IMF のコードです。末尾などの部分が、単位や調整の方法を表します。
+    指標コードは、各国のファイルに書かれている IMF のコードです。末尾などの部分が、単位や調整の方法を表します。
 
-  - IX は指数、PT は %、XDC は自国通貨、EUR はユーロ、USD は米ドル、PE_NUM は人数
-  - SA は季節調整済み、R は実質
-  - BY_CP_A_IX は前年の同じ時期を 100 とした指数、BY_PP_IX は前の時期を 100 とした指数、FY は会計年度
-  - LUR で始まる失業率は、コードが PE_NUM で終わっていても % です
+    - IX は指数、PT は %、XDC は自国通貨、EUR はユーロ、USD は米ドル、PE_NUM は人数
+    - SA は季節調整済み、R は実質
+    - BY_CP_A_IX は前年の同じ時期を 100 とした指数、BY_PP_IX は前の時期を 100 とした指数、FY は会計年度
+    - LUR で始まる失業率は、コードが PE_NUM で終わっていても % です
 
-  よく使う指標コード:
+    よく使う指標コード:
 
-  - 名目 GDP: NGDP_XDC、NGDP_SA_XDC、NGDP_SA_EUR
-  - 実質 GDP: NGDP_R_XDC、NGDP_R_CH_XDC（連鎖方式）、NGDP_R_SA_XDC など
-  - 消費者物価指数: PCPI_IX（22 か国すべてにある）
-  - 生産者物価指数: PPPI_IX
-  - 鉱工業生産指数: AIP_IX、AIP_SA_IX
-  - 就業者数: LE_PE_NUM、LE_PE_SA_NUM
-  - 失業者数: LU_PE_NUM
-  - 人口: LP_PE_NUM（セルビアは LP_PE_NUM_EOP、スリナムは年央の LP_PE_NUM_MOP と年末の LP_PE_NUM_EOP）
-  - 輸出額・輸入額: TXG_FOB と TMG_CIF に、通貨の XDC・EUR・USD が続く。スリナムの輸入額は TMG_FOB_USD
+    - 名目 GDP: NGDP_XDC、NGDP_SA_XDC、NGDP_SA_EUR
+    - 実質 GDP: NGDP_R_XDC、NGDP_R_CH_XDC（連鎖方式）、NGDP_R_SA_XDC など
+    - 消費者物価指数: PCPI_IX（22 か国すべてにある）
+    - 生産者物価指数: PPPI_IX
+    - 鉱工業生産指数: AIP_IX、AIP_SA_IX
+    - 就業者数: LE_PE_NUM、LE_PE_SA_NUM
+    - 失業者数: LU_PE_NUM
+    - 人口: LP_PE_NUM（セルビアは LP_PE_NUM_EOP、スリナムは年央の LP_PE_NUM_MOP と年末の LP_PE_NUM_EOP）
+    - 輸出額・輸入額: TXG_FOB と TMG_CIF に、通貨の XDC・EUR・USD が続く。スリナムの輸入額は TMG_FOB_USD
+  en: |-
+    Indicators available for each country. Each row is one frequency of one indicator in one country.
+
+    The indicator code is the IMF code written in each country's file. Parts of the code, such as the suffix, show the unit and the adjustment method.
+
+    - IX is an index, PT is %, XDC is domestic currency, EUR is euros, USD is US dollars, PE_NUM is number of persons
+    - SA is seasonally adjusted, R is real
+    - BY_CP_A_IX is an index with the same period of the previous year = 100, BY_PP_IX is an index with the previous period = 100, FY is fiscal year
+    - Unemployment rates whose code starts with LUR are in %, even when the code ends with PE_NUM
+
+    Frequently used indicator codes:
+
+    - Nominal GDP: NGDP_XDC, NGDP_SA_XDC, NGDP_SA_EUR
+    - Real GDP: NGDP_R_XDC, NGDP_R_CH_XDC (chain-linked), NGDP_R_SA_XDC, and others
+    - Consumer price index: PCPI_IX (available for all 22 countries)
+    - Producer price index: PPPI_IX
+    - Industrial production index: AIP_IX, AIP_SA_IX
+    - Number of employed persons: LE_PE_NUM, LE_PE_SA_NUM
+    - Number of unemployed persons: LU_PE_NUM
+    - Population: LP_PE_NUM (Serbia uses LP_PE_NUM_EOP; Suriname has LP_PE_NUM_MOP for mid-year and LP_PE_NUM_EOP for end of year)
+    - Exports and imports: TXG_FOB and TMG_CIF, followed by the currency XDC, EUR, or USD. Suriname's imports are TMG_FOB_USD
 primary_key: [country_code, topic_code, indicator_code, frequency]
 sources: [nsdp]
 columns:
   - name: country_code
-    title: 国コード
-    description: ISO 3166-1 alpha-3 の 3 文字コード
+    title:
+      ja: 国コード
+      en: Country code
+    description:
+      ja: ISO 3166-1 alpha-3 の 3 文字コード
+      en: ISO 3166-1 alpha-3 three-letter code
     dimension: categorical
     entity: country
   - name: topic_code
-    title: 分野コード
-    description: IMF の分野のコード
+    title:
+      ja: 分野コード
+      en: Data category code
+    description:
+      ja: IMF の分野のコード
+      en: IMF data category code
     dimension: categorical
   - name: topic
-    title: 分野
+    title:
+      ja: 分野
+      en: Data category
     dimension: categorical
   - name: indicator_code
-    title: 指標コード
-    description: IMF の指標のコード
+    title:
+      ja: 指標コード
+      en: Indicator code
+    description:
+      ja: IMF の指標のコード
+      en: IMF indicator code
     dimension: categorical
   - name: is_seasonally_adjusted
-    title: 季節調整済みか
-    description: 指標コードに SA があれば true。コードに書かずに季節調整した値を載せている国もありうる
+    title:
+      ja: 季節調整済みか
+      en: Seasonally adjusted flag
+    description:
+      ja: 指標コードに SA があれば true。コードに書かずに季節調整した値を載せている国もありうる
+      en: true if the indicator code contains SA. Some countries may publish seasonally adjusted values without saying so in the code
   - name: frequency
-    title: 周期
-    description: annual は年、quarterly は四半期、monthly は月
+    title:
+      ja: 周期
+      en: Frequency
+    description:
+      ja: annual は年、quarterly は四半期、monthly は月
+      en: annual is yearly, quarterly is quarterly, monthly is monthly
     dimension: categorical
   - name: unit_multiplier
-    title: 単位の倍率
-    description: 10 の何乗を掛けると、人・通貨・% などの単位になるか。3 なら千、6 なら百万。公表された倍率では桁が合わない系列は直している
+    title:
+      ja: 単位の倍率
+      en: Unit multiplier
+    description:
+      ja: 10 の何乗を掛けると、人・通貨・% などの単位になるか。3 なら千、6 なら百万。公表された倍率では桁が合わない系列は直している
+      en: Power of 10 that converts to units such as persons, currency, or %. 3 means thousands and 6 means millions. Series whose published multiplier gives the wrong order of magnitude have been corrected
   - name: published_unit_multiplier
-    title: 公表された単位の倍率
-    description: ファイルに書かれている倍率。unit_multiplier と違う行が、Queria が直した系列
+    title:
+      ja: 公表された単位の倍率
+      en: Published unit multiplier
+    description:
+      ja: ファイルに書かれている倍率。unit_multiplier と違う行が、Queria が直した系列
+      en: Multiplier written in the file. Rows where it differs from unit_multiplier are series that Queria corrected
   - name: base_period
-    title: 指数の基準
-    description: ファイルに書かれている基準年。指数でない系列は空
+    title:
+      ja: 指数の基準
+      en: Index base
+    description:
+      ja: ファイルに書かれている基準年。指数でない系列は空
+      en: Base year written in the file. Empty for series that are not indexes
     dimension: categorical
   - name: note
-    title: 注意
-    description: 指標コードと値の単位が合わない、途中で値がつながらないなど、読むときに注意が要る系列の説明
+    title:
+      ja: 注意
+      en: Note
+    description:
+      ja: 指標コードと値の単位が合わない、途中で値がつながらないなど、読むときに注意が要る系列の説明
+      en: Explanation for series that need care when read, for example where the unit of the values does not match the indicator code or the values have a break
   - name: first_period
-    title: 最初の時期
+    title:
+      ja: 最初の時期
+      en: First period
   - name: last_period
-    title: 最新の時期
+    title:
+      ja: 最新の時期
+      en: Latest period
   - name: source_url
-    title: 出典 URL
-    description: その国のファイル
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: その国のファイル
+      en: The country's file

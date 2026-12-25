@@ -1,44 +1,89 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 値
-description: |-
-  国と指標ごとの値です。1 行が 1 か国の 1 指標の 1 時期です。
+title:
+  ja: 値
+  en: Values
+description:
+  ja: |-
+    国と指標ごとの値です。1 行が 1 か国の 1 指標の 1 時期です。
 
-  - 国を並べるときは、indicator_code と frequency を 1 つに絞ってください
-  - 同じ指標でも、国によって季節調整の有無や通貨が違い、コードが分かれます。series で、その国にあるコードを確かめてください
-  - 物価や生産の指数は、基準年が国によって違います。水準ではなく、前年比などの伸び率で比べてください
-  - 賃金は、国によって月額・週額・時間額・指数の違いがあります。金額をそのまま比べないでください
-  - ジョージアの人口は、2025 年までが 2024 年の人口調査に合わせて改定する前の値、2026 年が改定後の値です。2025 年から 2026 年の増加は、実際の増加ではありません
-  - パナマの輸出額 TXG_FOB_XDC と輸入額 TMG_CIF_XDC は、コロン自由貿易地域の分を含みません。含めるには、再輸出 TRXFZ_FOB_XDC と輸入 TMGFZ_CIF_XDC を足してください
-  - 値は後から改定されます。この表は、最新のファイルにある値だけを持ちます
+    - 国を並べるときは、indicator_code と frequency を 1 つに絞ってください
+    - 同じ指標でも、国によって季節調整の有無や通貨が違い、コードが分かれます。series で、その国にあるコードを確かめてください
+    - 物価や生産の指数は、基準年が国によって違います。水準ではなく、前年比などの伸び率で比べてください
+    - 賃金は、国によって月額・週額・時間額・指数の違いがあります。金額をそのまま比べないでください
+    - ジョージアの人口は、2025 年までが 2024 年の人口調査に合わせて改定する前の値、2026 年が改定後の値です。2025 年から 2026 年の増加は、実際の増加ではありません
+    - パナマの輸出額 TXG_FOB_XDC と輸入額 TMG_CIF_XDC は、コロン自由貿易地域の分を含みません。含めるには、再輸出 TRXFZ_FOB_XDC と輸入 TMGFZ_CIF_XDC を足してください
+    - 値は後から改定されます。この表は、最新のファイルにある値だけを持ちます
+  en: |-
+    Values by country and indicator. Each row is one period of one indicator in one country.
+
+    - When you compare countries, filter to a single indicator_code and frequency
+    - Even for the same indicator, seasonal adjustment and currency differ by country, so the codes differ. Check series for the codes available for each country
+    - Base years of price and production indexes differ by country. Compare growth rates, such as year-on-year changes, not levels
+    - Wages may be monthly, weekly, hourly, or an index depending on the country. Do not compare the amounts directly
+    - For Georgia, population up to 2025 is the value before revision to match the 2024 population census, and 2026 is the revised value. The increase from 2025 to 2026 is not an actual increase
+    - Panama's exports TXG_FOB_XDC and imports TMG_CIF_XDC exclude the Colón Free Zone. To include it, add re-exports TRXFZ_FOB_XDC and imports TMGFZ_CIF_XDC
+    - Values are revised later. This table holds only the values in the latest files
 primary_key: [country_code, topic_code, indicator_code, frequency, period_start]
 sources: [nsdp]
 columns:
   - name: country_code
-    title: 国コード
-    description: ISO 3166-1 alpha-3 の 3 文字コード
+    title:
+      ja: 国コード
+      en: Country code
+    description:
+      ja: ISO 3166-1 alpha-3 の 3 文字コード
+      en: ISO 3166-1 alpha-3 three-letter code
     dimension: categorical
     entity: country
   - name: topic_code
-    title: 分野コード
-    description: series の topic_code と同じ
+    title:
+      ja: 分野コード
+      en: Data category code
+    description:
+      ja: series の topic_code と同じ
+      en: Same as topic_code in series
     dimension: categorical
   - name: indicator_code
-    title: 指標コード
-    description: series の indicator_code と同じ
+    title:
+      ja: 指標コード
+      en: Indicator code
+    description:
+      ja: series の indicator_code と同じ
+      en: Same as indicator_code in series
     dimension: categorical
   - name: frequency
-    title: 周期
-    description: annual は年、quarterly は四半期、monthly は月
+    title:
+      ja: 周期
+      en: Frequency
+    description:
+      ja: annual は年、quarterly は四半期、monthly は月
+      en: annual is yearly, quarterly is quarterly, monthly is monthly
     dimension: categorical
   - name: period_start
-    title: 時期の初日
-    description: 2026 年第 3 四半期なら 2026-07-01。パキスタンの GDP と労働力は会計年度なので、2026 年度なら 2025-07-01
+    title:
+      ja: 時期の初日
+      en: First day of the period
+    description:
+      ja: 2026 年第 3 四半期なら 2026-07-01。パキスタンの GDP と労働力は会計年度なので、2026 年度なら 2025-07-01
+      en: 2026-07-01 for the third quarter of 2026. Pakistan's GDP and labor force use the fiscal year, so fiscal year 2026 is 2025-07-01
   - name: value
-    title: 値
-    description: 倍率を掛けて、人・通貨・% などの単位にそろえた値。published_value に 10 の unit_multiplier 乗を掛けている
+    title:
+      ja: 値
+      en: Value
+    description:
+      ja: 倍率を掛けて、人・通貨・% などの単位にそろえた値。published_value に 10 の unit_multiplier 乗を掛けている
+      en: Value converted by the multiplier to units such as persons, currency, or %. It is published_value multiplied by 10 to the power of unit_multiplier
   - name: published_value
-    title: 公表された値
-    description: ファイルに書かれている値のまま。千人・百万ユーロなどの単位で書かれている
+    title:
+      ja: 公表された値
+      en: Published value
+    description:
+      ja: ファイルに書かれている値のまま。千人・百万ユーロなどの単位で書かれている
+      en: Value exactly as written in the file, in units such as thousands of persons or millions of euros
   - name: source_url
-    title: 出典 URL
-    description: 値を取った、その国のファイル
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: 値を取った、その国のファイル
+      en: The country's file from which the value was taken
