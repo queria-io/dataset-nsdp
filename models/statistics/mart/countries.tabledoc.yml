@@ -9,10 +9,12 @@ columns:
     title: 国コード
     description: ISO 3166-1 alpha-3 の 3 文字コード
     dimension: categorical
+    entity: country
   - name: iso2_code
     title: 2 文字の国コード
     description: ISO 3166-1 alpha-2
     dimension: categorical
+    entity: country
   - name: country
     title: 国名
     dimension: categorical
