@@ -1,6 +1,7 @@
 {# 指標に絞り込んで国を並べることが多いので、指標・国・周期・時期の順に並べる #}
 
 select
+    o.country_code as iso3_code,
     o.country_code,
     o.topic_code,
     o.indicator_code,

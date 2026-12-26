@@ -15,12 +15,12 @@
 消費者物価の前年同月比（%）を国ごとに並べる:
 
 ```sql
-SELECT country_code, period_start,
-  100 * (value / lag(value, 12) OVER (PARTITION BY country_code ORDER BY period_start) - 1) AS change
+SELECT iso3_code, period_start,
+  100 * (value / lag(value, 12) OVER (PARTITION BY iso3_code ORDER BY period_start) - 1) AS change
 FROM nsdp.statistics.observations
 WHERE indicator_code = 'PCPI_IX' AND frequency = 'monthly'
-  AND country_code <> 'HUN'  -- 前年 12 月を 100 とした値なので、この式では求められない
-ORDER BY period_start DESC, country_code;
+  AND iso3_code <> 'HUN'  -- 前年 12 月を 100 とした値なので、この式では求められない
+ORDER BY period_start DESC, iso3_code;
 ```
 
 ある国にある指標を探す:
@@ -28,7 +28,7 @@ ORDER BY period_start DESC, country_code;
 ```sql
 SELECT topic, indicator_code, frequency, first_period, last_period
 FROM nsdp.statistics.series
-WHERE country_code = 'JPN';
+WHERE iso3_code = 'JPN';
 ```
 
 ## 読むときの注意

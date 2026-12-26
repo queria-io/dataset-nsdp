@@ -7,16 +7,25 @@ description:
     収録している国と、統計を公表している機関、利用条件です。1 行が 1 か国の 1 機関です。オーストリアは、統計局と中央銀行の 2 行があります。
   en: |-
     Countries covered, the agencies that publish the statistics, and the terms of use. Each row is one agency in one country. Austria has two rows, one for the statistical office and one for the central bank.
-primary_key: [country_code, publisher]
+primary_key: [iso3_code, publisher]
 sources: [nsdp]
 columns:
-  - name: country_code
+  - name: iso3_code
     title:
-      ja: 国コード
-      en: Country code
+      ja: 国コード（3 文字）
+      en: Country code (3-letter)
     description:
       ja: ISO 3166-1 alpha-3 の 3 文字コード
       en: ISO 3166-1 alpha-3 three-letter code
+    dimension: categorical
+    entity: country
+  - name: country_code
+    title:
+      ja: 国コード（前の名前）
+      en: Country code (earlier name)
+    description:
+      ja: iso3_code と同じ値の、前の名前の列。新しい SQL では iso3_code を使う
+      en: Earlier name of iso3_code, with the same values. Use iso3_code in new SQL
     dimension: categorical
     entity: country
   - name: iso2_code

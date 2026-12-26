@@ -1,4 +1,5 @@
 select
+    s.country_code as iso3_code,
     s.country_code,
     s.topic_code,
     case s.topic_code
