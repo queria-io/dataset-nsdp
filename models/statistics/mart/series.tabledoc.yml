@@ -112,8 +112,8 @@ columns:
       ja: 指数の基準
       en: Index base
     description:
-      ja: ファイルに書かれている基準年。指数でない系列は空
-      en: Base year written in the file. Empty for series that are not indexes
+      ja: ファイルに書かれている基準年。基準年が書かれていない系列は空
+      en: Base year written in the file. Empty when the file gives no base year
     dimension: categorical
   - name: note
     title:

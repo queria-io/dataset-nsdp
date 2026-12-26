@@ -19,6 +19,7 @@ SELECT country_code, period_start,
   100 * (value / lag(value, 12) OVER (PARTITION BY country_code ORDER BY period_start) - 1) AS change
 FROM nsdp.statistics.observations
 WHERE indicator_code = 'PCPI_IX' AND frequency = 'monthly'
+  AND country_code <> 'HUN'  -- 前年 12 月を 100 とした値なので、この式では求められない
 ORDER BY period_start DESC, country_code;
 ```
 
