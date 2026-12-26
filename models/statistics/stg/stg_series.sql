@@ -28,7 +28,8 @@ select distinct
         else cast(o.unit_mult as integer)
     end as unit_multiplier,
     cast(o.unit_mult as integer) as published_unit_multiplier,
-    nullif(o.base_per, '') as base_period,
+    -- 基準年の無い系列には、「該当なし」を表す _Z や 0 が書かれている
+    case when upper(trim(o.base_per)) not in ('', '_Z', '0') then trim(o.base_per) end as base_period,
     case
         when o.country_code = 'GEO' and o.data_domain = 'MET' then '指標のコードは自国通貨だが、値は米ドル'
         when o.country_code = 'FIN' and o.indicator = 'LCEA_XDC' then '指標のコードは自国通貨だが、値は指数'
