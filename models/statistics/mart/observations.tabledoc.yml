@@ -23,16 +23,25 @@ description:
     - For Georgia, population up to 2025 is the value before revision to match the 2024 population census, and 2026 is the revised value. The increase from 2025 to 2026 is not an actual increase
     - Panama's exports TXG_FOB_XDC and imports TMG_CIF_XDC exclude the Colón Free Zone. To include it, add re-exports TRXFZ_FOB_XDC and imports TMGFZ_CIF_XDC
     - Values are revised later. This table holds only the values in the latest files
-primary_key: [country_code, topic_code, indicator_code, frequency, period_start]
+primary_key: [iso3_code, topic_code, indicator_code, frequency, period_start]
 sources: [nsdp]
 columns:
-  - name: country_code
+  - name: iso3_code
     title:
-      ja: 国コード
-      en: Country code
+      ja: 国コード（3 文字）
+      en: Country code (3-letter)
     description:
       ja: ISO 3166-1 alpha-3 の 3 文字コード
       en: ISO 3166-1 alpha-3 three-letter code
+    dimension: categorical
+    entity: country
+  - name: country_code
+    title:
+      ja: 国コード（前の名前）
+      en: Country code (earlier name)
+    description:
+      ja: iso3_code と同じ値の、前の名前の列。新しい SQL では iso3_code を使う
+      en: Earlier name of iso3_code, with the same values. Use iso3_code in new SQL
     dimension: categorical
     entity: country
   - name: topic_code
