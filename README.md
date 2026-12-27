@@ -85,3 +85,7 @@ WHERE iso3_code = 'JPN';
 | [スリナム](https://statistics-suriname.org/enhanced-general-data-dissemination-standard-egdds/) | General Bureau of Statistics (ABS) | [CC BY 4.0](https://statistics-suriname.org/) |
 
 日本の企業物価指数は日本銀行の統計なので、含めていません。
+
+## ライセンス
+
+このリポジトリのコードのライセンスは [MIT](LICENSE.md) です。データには適用されません。データの利用条件は、出典の説明を確認してください。
