@@ -13,17 +13,30 @@ description:
 
     In line with the IMF data dissemination standards, each country compiles its key statistics on a page called the National Summary Data Page (NSDP) and attaches files in a common format (SDMX). This dataset is built by reading the files of national statistical offices and other agencies directly.
 topics:
-  - 国際比較
-  - 海外
-  - GDP
-  - 消費者物価指数
-  - 失業率
-  - 就業者
-  - 賃金
-  - 人口
-  - 貿易
-  - NSDP
-  - SDMX
+  ja:
+    - 国際比較
+    - 海外
+    - GDP
+    - 消費者物価指数
+    - 失業率
+    - 就業者
+    - 賃金
+    - 人口
+    - 貿易
+    - NSDP
+    - SDMX
+  en:
+    - international comparison
+    - overseas
+    - GDP
+    - consumer price index
+    - unemployment rate
+    - employed persons
+    - wages
+    - population
+    - trade
+    - NSDP
+    - SDMX
 language: ja
 spatial_coverage: [AT, BN, CZ, DE, ES, FI, FR, GB, GE, HU, IL, JP, LU, LV, MN, NL, PA, PK, RS, SE, SI, SR]
 
