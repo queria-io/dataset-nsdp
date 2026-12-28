@@ -1,6 +1,6 @@
 [
   {
-    "country_code": "GEO",
+    "iso3_code": "GEO",
     "iso2_code": "GE",
     "country": "ジョージア",
     "publisher": "National Statistics Office of Georgia (Geostat)",
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "country_code": "MNG",
+    "iso3_code": "MNG",
     "iso2_code": "MN",
     "country": "モンゴル",
     "publisher": "National Statistics Office of Mongolia",
@@ -37,7 +37,7 @@
     ]
   },
   {
-    "country_code": "AUT",
+    "iso3_code": "AUT",
     "iso2_code": "AT",
     "country": "オーストリア",
     "publisher": "Statistics Austria",
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "country_code": "AUT",
+    "iso3_code": "AUT",
     "iso2_code": "AT",
     "country": "オーストリア",
     "publisher": "Oesterreichische Nationalbank",
@@ -67,7 +67,7 @@
     ]
   },
   {
-    "country_code": "CZE",
+    "iso3_code": "CZE",
     "iso2_code": "CZ",
     "country": "チェコ",
     "publisher": "Czech Statistical Office",
@@ -87,7 +87,7 @@
     ]
   },
   {
-    "country_code": "FIN",
+    "iso3_code": "FIN",
     "iso2_code": "FI",
     "country": "フィンランド",
     "publisher": "Statistics Finland",
@@ -105,7 +105,7 @@
     ]
   },
   {
-    "country_code": "FRA",
+    "iso3_code": "FRA",
     "iso2_code": "FR",
     "country": "フランス",
     "publisher": "Insee",
@@ -125,7 +125,7 @@
     ]
   },
   {
-    "country_code": "DEU",
+    "iso3_code": "DEU",
     "iso2_code": "DE",
     "country": "ドイツ",
     "publisher": "Statistisches Bundesamt (Destatis)",
@@ -145,7 +145,7 @@
     ]
   },
   {
-    "country_code": "HUN",
+    "iso3_code": "HUN",
     "iso2_code": "HU",
     "country": "ハンガリー",
     "publisher": "Hungarian Central Statistical Office",
@@ -167,7 +167,7 @@
     ]
   },
   {
-    "country_code": "ISR",
+    "iso3_code": "ISR",
     "iso2_code": "IL",
     "country": "イスラエル",
     "publisher": "Israel Central Bureau of Statistics",
@@ -186,7 +186,7 @@
     ]
   },
   {
-    "country_code": "JPN",
+    "iso3_code": "JPN",
     "iso2_code": "JP",
     "country": "日本",
     "publisher": "政府統計の総合窓口（e-Stat）",
@@ -205,7 +205,7 @@
     ]
   },
   {
-    "country_code": "LVA",
+    "iso3_code": "LVA",
     "iso2_code": "LV",
     "country": "ラトビア",
     "publisher": "Central Statistical Bureau of Latvia",
@@ -225,7 +225,7 @@
     ]
   },
   {
-    "country_code": "LUX",
+    "iso3_code": "LUX",
     "iso2_code": "LU",
     "country": "ルクセンブルク",
     "publisher": "STATEC",
@@ -245,7 +245,7 @@
     ]
   },
   {
-    "country_code": "SWE",
+    "iso3_code": "SWE",
     "iso2_code": "SE",
     "country": "スウェーデン",
     "publisher": "Statistics Sweden",
@@ -265,7 +265,7 @@
     ]
   },
   {
-    "country_code": "GBR",
+    "iso3_code": "GBR",
     "iso2_code": "GB",
     "country": "英国",
     "publisher": "Office for National Statistics",
@@ -285,7 +285,7 @@
     ]
   },
   {
-    "country_code": "NLD",
+    "iso3_code": "NLD",
     "iso2_code": "NL",
     "country": "オランダ",
     "publisher": "Statistics Netherlands (CBS)",
@@ -305,7 +305,7 @@
     ]
   },
   {
-    "country_code": "SVN",
+    "iso3_code": "SVN",
     "iso2_code": "SI",
     "country": "スロベニア",
     "publisher": "Statistical Office of the Republic of Slovenia (SURS)",
@@ -325,7 +325,7 @@
     ]
   },
   {
-    "country_code": "ESP",
+    "iso3_code": "ESP",
     "iso2_code": "ES",
     "country": "スペイン",
     "publisher": "Instituto Nacional de Estadística (INE)",
@@ -345,7 +345,7 @@
     ]
   },
   {
-    "country_code": "SRB",
+    "iso3_code": "SRB",
     "iso2_code": "RS",
     "country": "セルビア",
     "publisher": "Statistical Office of the Republic of Serbia",
@@ -365,7 +365,7 @@
     ]
   },
   {
-    "country_code": "BRN",
+    "iso3_code": "BRN",
     "iso2_code": "BN",
     "country": "ブルネイ",
     "publisher": "Department of Economic Planning and Statistics",
@@ -381,7 +381,7 @@
     ]
   },
   {
-    "country_code": "PAK",
+    "iso3_code": "PAK",
     "iso2_code": "PK",
     "country": "パキスタン",
     "publisher": "Pakistan Bureau of Statistics",
@@ -400,7 +400,7 @@
     ]
   },
   {
-    "country_code": "PAN",
+    "iso3_code": "PAN",
     "iso2_code": "PA",
     "country": "パナマ",
     "publisher": "Instituto Nacional de Estadística y Censo (INEC)",
@@ -416,7 +416,7 @@
     ]
   },
   {
-    "country_code": "SUR",
+    "iso3_code": "SUR",
     "iso2_code": "SR",
     "country": "スリナム",
     "publisher": "General Bureau of Statistics (ABS)",

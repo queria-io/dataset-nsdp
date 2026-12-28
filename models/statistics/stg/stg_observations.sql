@@ -4,7 +4,7 @@
 
 with observations as (
     select
-        o.country_code,
+        o.iso3_code,
         o.data_domain as topic_code,
         o.indicator as indicator_code,
         {{ frequency('o.freq') }} as frequency,
@@ -15,7 +15,7 @@ with observations as (
             else strptime(trim(o.time_period) || '-01', '%Y-%m-%d')::date
         end
         - case
-            when o.country_code = 'PAK' and (o.data_domain = 'NAG' or contains(o.indicator, '_FY_')) then interval 6 month
+            when o.iso3_code = 'PAK' and (o.data_domain = 'NAG' or contains(o.indicator, '_FY_')) then interval 6 month
             else interval 0 month
         end as date) as period_start,
         try_cast(o.obs_value as double) as value,
@@ -27,8 +27,8 @@ with observations as (
 select o.*
 from observations o
 anti join (
-    select country_code, topic_code, indicator_code, frequency
+    select iso3_code, topic_code, indicator_code, frequency
     from observations
-    group by country_code, topic_code, indicator_code, frequency, period_start
+    group by iso3_code, topic_code, indicator_code, frequency, period_start
     having count(distinct value) > 1
-) using (country_code, topic_code, indicator_code, frequency)
+) using (iso3_code, topic_code, indicator_code, frequency)
