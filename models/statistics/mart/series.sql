@@ -1,6 +1,5 @@
 select
-    s.country_code as iso3_code,
-    s.country_code,
+    s.iso3_code,
     s.topic_code,
     case s.topic_code
         when 'NAG' then '国民経済計算（GDP）'
@@ -26,9 +25,9 @@ select
     s.source_url
 from {{ ref('stg_series') }} s
 join (
-    select country_code, topic_code, indicator_code, frequency,
+    select iso3_code, topic_code, indicator_code, frequency,
         min(period_start) as first_period, max(period_start) as last_period
     from {{ ref('stg_observations') }}
     group by all
-) o using (country_code, topic_code, indicator_code, frequency)
-order by s.country_code, s.topic_code, s.indicator_code, s.frequency
+) o using (iso3_code, topic_code, indicator_code, frequency)
+order by s.iso3_code, s.topic_code, s.indicator_code, s.frequency
